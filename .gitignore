@@ -1,0 +1,11 @@
+.env.local
+.env*
+!.env.example
+node_modules/
+.next/
+out/
+*.log
+dist/
+coverage/
+.DS_Store
+Thumbs.db
